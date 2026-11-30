@@ -59,3 +59,11 @@ Pretendo continuar desenvolvendo o projeto, adicionando funcionalidades como ger
 ---
 
 Projeto desenvolvido durante meus estudos de Python e construção de portfólio.
+
+
+
+## Resultado do projeto
+
+Abaixo está um exemplo do certificado gerado pelo programa:
+
+![Certificado gerado](./imagens/certificado.png)
